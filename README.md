@@ -5,11 +5,11 @@ Adapts the Segment Anything Model (ViT-H, 643.7M parameters) to nuclei instance 
 
 [Project page](https://anirudhnbharadwaj.vercel.app/projects/sam-lora) · [Report](report.pdf) · [Dataset: NuInsSeg](https://github.com/masih4/NuInsSeg)
 
-![Prediction on a held out fold](logs_32/fold_3_final_viz.png)
+![Prediction on a held-out fold](logs_32/fold_3_final_viz.png)
 
 ## Results
 
-Five fold cross validation on 665 H&E stained images.
+Five-fold cross-validation on 665 H&E-stained images.
 
 | Fold | Dice | AJI | PQ |
 |---|---:|---:|---:|
@@ -20,7 +20,7 @@ Five fold cross validation on 665 H&E stained images.
 | 5 | 0.8169 | 0.6364 | 0.5789 |
 | **Average** | **0.8233** | **0.6255** | **0.5724** |
 
-Averages are computed from the per fold values in [`logs_32/training.log`](logs_32/training.log).
+Averages are computed from the per-fold values in [`logs_32/training.log`](logs_32/training.log).
 
 ## Method
 
@@ -40,6 +40,6 @@ Averages are computed from the per fold values in [`logs_32/training.log`](logs_
 |---|---|
 | `models/model.py` | SAM with LoRA layers |
 | `data/` | Dataset, augmentation and utilities |
-| `logs_32/` | Metric curves, fold visualisations and the training log |
+| `logs_32/` | Metric curves, fold visualizations and the training log |
 
 Course project for CAP 5516 Medical Image Computing, University of Central Florida, 2025.
